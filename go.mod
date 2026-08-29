@@ -4,7 +4,7 @@ go 1.13
 
 require (
 	github.com/clbanning/x2j v0.0.0-20191024224557-825249438eec // indirect
-	github.com/gorilla/websocket v1.4.1
+	github.com/gorilla/websocket v1.5.3
 	github.com/joho/godotenv v1.3.0
 	github.com/kr/pretty v0.1.0 // indirect
 	github.com/stretchr/codecs v0.0.0-20170403063245-04a5b1e1910d // indirect
